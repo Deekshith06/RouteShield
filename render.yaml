@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: routeshield-ner
+    runtime: image
+    image:
+      url: ghcr.io/deekshith06/routeshield:latest
+    plan: free
+    healthCheckPath: /api/v1/capabilities
+    envVars:
+      - key: ROUTESHIELD_HOST
+        value: 0.0.0.0
+      - key: ROUTESHIELD_PUBLIC
+        value: "true"
