@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://routeshield-v24s.onrender.com/api/:path*"
+    },
+    {
+      "source": "/planner",
+      "destination": "https://routeshield-v24s.onrender.com/planner/"
+    },
+    {
+      "source": "/planner/:path*",
+      "destination": "https://routeshield-v24s.onrender.com/planner/:path*"
+    },
+    {
+      "source": "/((?!api/|planner(?:/|$)|assets/|icon\\.svg$|icon-192\\.png$|icon-512\\.png$|manifest\\.webmanifest$|sw\\.js$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
