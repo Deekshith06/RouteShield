@@ -1,0 +1,22 @@
+{
+  "boundaryID": "IND-ADM2-76128533",
+  "boundaryYearRepresented": "2021",
+  "boundarySource": "Pathways Data Pvt. Ltd., lgdirectory.gov.in",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "licenseSource": "https://geonode.pathwaysdata.com/layers/geonode:IND_ADM2/metadata_detail",
+  "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson",
+  "buildDate": "Nov 02, 2026",
+  "boundaryType": "ADM2",
+  "boundaryISO": "IND",
+  "originalSha256": "f7d1fdc9f969f3d46866f9f10a5ea1a0f7c4e02bdc0e8cc32e390bbb7bf5d657",
+  "fileSha256": "23705ce6256e0ffae0d95ed2ea2a29676b9d303b45fced0d39f086452de1ffdd",
+  "districts": 71,
+  "studyBounds": [
+    90.9,
+    23.2,
+    94.65,
+    26.65
+  ],
+  "transformation": "Selected whole 2021 source polygons intersecting the existing RouteShield study bounds; no simplification or coordinate edits. Releases use midpoint assignment; this is not a legal jurisdiction determination.",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/"
+}

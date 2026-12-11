@@ -1,0 +1,35 @@
+:80 {
+	encode zstd gzip
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy same-origin
+		Permissions-Policy "geolocation=(self), camera=(self)"
+		X-Frame-Options DENY
+	}
+
+	basic_auth {
+		{$NER_GATEWAY_USER} {$NER_GATEWAY_PASSWORD_HASH}
+	}
+
+	@upload {
+		method POST
+		path /api/v1/incidents /api/v1/incidents/
+	}
+	request_body @upload {
+		max_size 924000
+	}
+
+	@api path /api/* /planner /planner/* /ws/* /docs /redoc /openapi.json
+	handle @api {
+		reverse_proxy api:8000 {
+			header_up -Authorization
+		}
+	}
+	handle {
+		root * /srv
+		header /sw.js Cache-Control "no-cache"
+		header /index.html Cache-Control "no-cache"
+		try_files {path} /index.html
+		file_server
+	}
+}

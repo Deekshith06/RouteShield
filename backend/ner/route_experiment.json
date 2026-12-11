@@ -1,0 +1,31 @@
+{
+  "corridor_days": 13152,
+  "exposure_fallback_corridors": 12,
+  "methods": {
+    "Nominal fastest": {
+      "elapsed": 9.06478102189781,
+      "late": 0.0,
+      "on_time": 1.0
+    },
+    "Least exposure (upper bound)": {
+      "elapsed": 11.199057177615572,
+      "late": 2.454166666666694,
+      "on_time": 0.9750000000001537
+    },
+    "Fixed mean holds": {
+      "elapsed": 13.75,
+      "late": 4.887500000000012,
+      "on_time": 0.9500000000001664
+    },
+    "Fixed weather hold": {
+      "elapsed": 11.93286192214112,
+      "late": 3.637500000000314,
+      "on_time": 0.9625000000002019
+    },
+    "Rainfall replay": {
+      "elapsed": 8.871654501216545,
+      "late": 0.15123555352798035,
+      "on_time": 0.9984375000000059
+    }
+  }
+}

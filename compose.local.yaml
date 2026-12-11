@@ -1,0 +1,72 @@
+name: routeshield-local
+services:
+  db:
+    build:
+      context: ./backend
+      dockerfile: postgres.Dockerfile
+    environment:
+      POSTGRES_DB: ner
+      POSTGRES_USER: ner_admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Use Start Full Project}
+      NER_WEB_DB_PASSWORD: ${NER_WEB_DB_PASSWORD:?Use Start Full Project}
+      NER_INGEST_DB_PASSWORD: ${NER_INGEST_DB_PASSWORD:?Use Start Full Project}
+      NER_WEATHER_DB_PASSWORD: ${NER_WEATHER_DB_PASSWORD:?Use Start Full Project}
+    volumes:
+      - local_database:/var/lib/postgresql/data
+      - ./backend/schema.sql:/docker-entrypoint-initdb.d/10-schema.sql:ro
+      - ./backend/database/20-roles.sh:/docker-entrypoint-initdb.d/20-roles.sh:ro
+      - ./backend/database/roles.sql:/opt/ner/database/roles.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", 'PGPASSWORD="$$POSTGRES_PASSWORD" psql -XAtq -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB" -c "SELECT to_regclass(''public.geography_generation'') IS NOT NULL AND EXISTS (SELECT FROM pg_roles WHERE rolname = ''ner_web'') AND EXISTS (SELECT FROM pg_roles WHERE rolname = ''ner_ingest'')" | grep -qx t']
+      interval: 4s
+      timeout: 4s
+      retries: 40
+    restart: unless-stopped
+  seed:
+    build: ./backend
+    image: routeshield-local-api
+    command: ["python", "-m", "ner.seed_local_roads"]
+    environment:
+      NER_DB_HOST: db
+      NER_DB_USER: ner_ingest
+      NER_DB_PASSWORD: ${NER_INGEST_DB_PASSWORD:?Use Start Full Project}
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    build: ./backend
+    image: routeshield-local-api
+    environment:
+      NER_DB_HOST: db
+      NER_DB_USER: ner_web
+      NER_DB_PASSWORD: ${NER_WEB_DB_PASSWORD:?Use Start Full Project}
+      NER_REVIEW_TOKEN: ${NER_REVIEW_TOKEN:?Use Start Full Project}
+      NER_FLEET_ENABLED: ${NER_FLEET_ENABLED:-false}
+      ROUTESHIELD_DIST: /app/frontend-dist
+    volumes:
+      - ./frontend/dist:/app/frontend-dist:ro
+    ports:
+      - "127.0.0.1:8080:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/v1/capabilities', timeout=3).read()"]
+      interval: 4s
+      timeout: 4s
+      retries: 30
+    depends_on:
+      db:
+        condition: service_healthy
+    init: true
+    restart: unless-stopped
+  weather:
+    profiles: ["weather"]
+    image: routeshield-local-api
+    command: ["python", "-m", "ner.ml_hazard_model", "refresh"]
+    environment:
+      NER_DB_HOST: db
+      NER_DB_USER: ner_weather
+      NER_DB_PASSWORD: ${NER_WEATHER_DB_PASSWORD:?Use Start Full Project}
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  local_database:

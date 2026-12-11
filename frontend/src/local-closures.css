@@ -1,0 +1,12 @@
+.closure-desk .desk-top{background:#153340;color:#edf8fa;padding:clamp(20px,4vw,38px);border-radius:18px}
+.closure-desk .desk-top p{color:#d0e2e6;max-width:68ch}
+.closure-desk .desk-tag{font:700 11px/1.4 ui-monospace,monospace;letter-spacing:.1em;color:#b5f2bb}
+.closure-desk .desk-form{display:grid;gap:12px;align-items:stretch;border-radius:12px}
+.closure-desk .desk-form input,.closure-desk select,.closure-desk textarea{width:100%;padding:8px;border:1px solid #8ba3a8;border-radius:7px;background:#f7fbfb;color:#183642}
+.closure-desk .desk-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.closure-desk .desk-actions{align-items:end}.closure-desk .desk-actions label{min-width:min(100%,12rem)}
+.closure-desk .desk-state{display:inline-block;font-weight:700;font-size:13px;background:#e6efef;padding:3px 10px;border-radius:20px;color:#174747}
+.closure-desk .desk-list{display:grid;gap:12px}
+.closure-desk article h3{font-size:1.1rem;margin:8px 0;font-weight:700}
+.closure-desk .desk-nav{display:flex;gap:12px;flex-wrap:wrap}.closure-desk a:hover{text-decoration:underline}
+@media(max-width:520px){.closure-desk .desk-fields{grid-template-columns:minmax(0,1fr)}}

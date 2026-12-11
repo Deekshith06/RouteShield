@@ -1,0 +1,227 @@
+{
+  "rain": {
+    "scores": {
+      "2023": {
+        "model": {
+          "n": 365,
+          "positive": 96,
+          "prevalence": 0.26301369863013696,
+          "brier": 0.10865476649804892,
+          "average_precision": 0.7876230326258188
+        },
+        "monthly": {
+          "n": 365,
+          "positive": 96,
+          "prevalence": 0.26301369863013696,
+          "brier": 0.13764825744445702,
+          "average_precision": 0.6222487958529835
+        }
+      },
+      "2024": {
+        "model": {
+          "n": 366,
+          "positive": 96,
+          "prevalence": 0.26229508196721313,
+          "brier": 0.10783654990666425,
+          "average_precision": 0.7825308007568919
+        },
+        "monthly": {
+          "n": 366,
+          "positive": 96,
+          "prevalence": 0.26229508196721313,
+          "brier": 0.13840444519082268,
+          "average_precision": 0.5615099310198352
+        }
+      },
+      "2025": {
+        "model": {
+          "n": 365,
+          "positive": 105,
+          "prevalence": 0.2876712328767123,
+          "brier": 0.13496772713331337,
+          "average_precision": 0.6859136304070017
+        },
+        "monthly": {
+          "n": 365,
+          "positive": 105,
+          "prevalence": 0.2876712328767123,
+          "brier": 0.14755104135961392,
+          "average_precision": 0.5736906894733652
+        }
+      },
+      "pooled": {
+        "model": {
+          "n": 1096,
+          "positive": 297,
+          "prevalence": 0.270985401459854,
+          "brier": 0.11714451408876492,
+          "average_precision": 0.7513279114569672
+        },
+        "monthly": {
+          "n": 1096,
+          "positive": 297,
+          "prevalence": 0.270985401459854,
+          "brier": 0.1411986961709188,
+          "average_precision": 0.5826487883519628
+        }
+      }
+    },
+    "calibration": [
+      {
+        "lower": 0.0,
+        "upper": 0.2,
+        "n": 566,
+        "observed": 0.045936395759717315,
+        "predicted": 0.04532815930831023
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.4,
+        "n": 177,
+        "observed": 0.288135593220339,
+        "predicted": 0.2991084554974214
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.6,
+        "n": 160,
+        "observed": 0.45625,
+        "predicted": 0.4999769896756927
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.8,
+        "n": 130,
+        "observed": 0.7076923076923077,
+        "predicted": 0.6962831273173176
+      },
+      {
+        "lower": 0.8,
+        "upper": 1.0,
+        "n": 63,
+        "observed": 0.873015873015873,
+        "predicted": 0.8791617340564886
+      }
+    ],
+    "ablations": {
+      "season_only": {
+        "n": 1096,
+        "positive": 297,
+        "prevalence": 0.270985401459854,
+        "brier": 0.13515729803829435,
+        "average_precision": 0.6439075977179033
+      },
+      "rain_lags_only": {
+        "n": 1096,
+        "positive": 297,
+        "prevalence": 0.270985401459854,
+        "brier": 0.1231964565594486,
+        "average_precision": 0.7204624899179803
+      },
+      "prior_day_only": {
+        "n": 1096,
+        "positive": 297,
+        "prevalence": 0.270985401459854,
+        "brier": 0.12467424384334255,
+        "average_precision": 0.7159985956535376
+      }
+    },
+    "dispatch": {
+      "outcomes": {
+        "full": {
+          "mean": 8.871654501216545,
+          "late": 0.15123555352798054,
+          "on_time": 0.9984375,
+          "score": 9.022890054744526
+        },
+        "monthly": {
+          "mean": 9.06478102189781,
+          "late": 0.0,
+          "on_time": 1.0,
+          "score": 9.06478102189781
+        },
+        "perfect_weather": {
+          "mean": 7.619525547445256,
+          "late": 0.985709397810219,
+          "on_time": 0.9898380474452555,
+          "score": 8.605234945255475
+        }
+      },
+      "different_corridor_days": 411,
+      "score_difference": -0.04189096715328467,
+      "score_difference_block_interval": [
+        -0.0819875304136253,
+        -0.003797901459854015
+      ]
+    }
+  },
+  "landslide": {
+    "scores": {
+      "2015": {
+        "model": {
+          "n": 4380,
+          "positive": 15,
+          "prevalence": 0.003424657534246575,
+          "brier": 0.0033988329156439887,
+          "average_precision": 0.011166053887776898
+        },
+        "monthly": {
+          "n": 4380,
+          "positive": 15,
+          "prevalence": 0.003424657534246575,
+          "brier": 0.0034059800831819447,
+          "average_precision": 0.009016314966906231
+        }
+      },
+      "2016": {
+        "model": {
+          "n": 4392,
+          "positive": 8,
+          "prevalence": 0.0018214936247723133,
+          "brier": 0.0018183502708327421,
+          "average_precision": 0.0060075788296834395
+        },
+        "monthly": {
+          "n": 4392,
+          "positive": 8,
+          "prevalence": 0.0018214936247723133,
+          "brier": 0.0018166691812173976,
+          "average_precision": 0.003414338109018112
+        }
+      },
+      "pooled": {
+        "model": {
+          "n": 8772,
+          "positive": 23,
+          "prevalence": 0.0026219790241678066,
+          "brier": 0.002607510551757646,
+          "average_precision": 0.007931210758207411
+        },
+        "monthly": {
+          "n": 8772,
+          "positive": 23,
+          "prevalence": 0.0026219790241678066,
+          "brier": 0.002610237552239367,
+          "average_precision": 0.005845341206626784
+        }
+      }
+    },
+    "spatial_folds": 12,
+    "held_out_cell_and_time": {
+      "model": {
+        "n": 8772,
+        "positive": 23,
+        "prevalence": 0.0026219790241678066,
+        "brier": 0.0026092693393602495,
+        "average_precision": 0.007780142815868017
+      },
+      "monthly": {
+        "n": 8772,
+        "positive": 23,
+        "prevalence": 0.0026219790241678066,
+        "brier": 0.002611756791896078,
+        "average_precision": 0.004580626760175417
+      }
+    }
+  }
+}

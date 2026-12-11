@@ -1,0 +1,323 @@
+event_id,date,grid_lat,grid_lon,latitude,longitude,setting,title,source
+2164,2010-07-29,25.25,94.5,25.3098633,94.48214677,unknown,"Chingai-Kuingai(Quingai) route (16 kms), Chingai subdivision, Ukhrul district, Manipur",http://www.e-pao.net/GP.asp?src=28..210810.aug10
+9965,2016-09-05,26.25,94.5,26.324724,94.514651,,Landslide in Nagaland,http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDEwMjA2OQ%3D%3D
+9966,2016-09-05,26.0,94.25,26.092493,94.257523,,Landslide in Wokha-Merapani Road,http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDEwMjA2OQ%3D%3D
+5122,2013-07-17,25.75,94.0,25.7658,93.9413,unknown,"National Highway 29 Between Patkai Bridge And Kukidolong, Nagaland",http://www.thehindu.com/news/national/other-states/fresh-mudslides-affect-traffic-in-nagalandmanipur/article4928261.ece
+5123,2013-07-17,25.75,94.0,25.7131,94.0885,unknown,"National Highway 2 Near Meriema Village, 10 Km Away From Kohima",http://www.thehindu.com/news/national/other-states/fresh-mudslides-affect-traffic-in-nagalandmanipur/article4928261.ece
+9984,2017-07-01,26.25,94.25,26.1445447,94.24416766,above_road,Landslide along Wokha-Merapani road,https://news.webindia123.com/news/Articles/India/20170703/3137813.html
+9940,2017-07-03,26.25,91.75,26.20450454,91.87202793,natural_slope,Landslide in Panikhaiti kills girl,http://www.tribuneindia.com/news/nation/7-year-old-girl-killed-by-landslide-at-guwahati/431122.html
+9974,2017-07-04,25.5,94.25,25.4976444,94.12901274,above_road,Landslide blocks road,http://www.ifp.co.in/item/1610-landslide-at-mao-gate
+9972,2017-07-03,26.25,92.0,26.22247247,91.92053028,unknown,Fatal landslide in Chandrapur,http://www.hindustantimes.com/india-news/two-more-killed-in-assam-floods-more-than-3-5-lakh-people-affected/story-MmZHSSifUM78Jhd7l8lEzJ.html
+9951,2017-07-03,26.0,91.75,26.1061808,91.85158907,unknown,Landslide hits Jorabat,http://www.assamtribune.com/scripts/detailsnew.asp?id=jul0417/city055
+9952,2017-07-03,26.0,91.75,26.10430759,91.86227824,unknown,Landslide hits Jorabat,http://www.assamtribune.com/scripts/detailsnew.asp?id=jul0417/city055
+9983,2017-07-01,26.0,94.25,26.11613908,94.24222574,above_road,Landslides blocks Wokha-Merapani Road,https://news.webindia123.com/news/Articles/India/20170703/3137813.html
+9989,2017-06-28,23.75,93.0,23.69461107,92.87641207,above_road,Landslide damages road,https://www.zoramobserver.com/mizoram/aizawl-champhai-road-cut-off-by-strange-landslide/
+9982,2017-07-01,26.25,94.5,26.3312531,94.55427723,above_road,Landslide blocks roads,https://news.webindia123.com/news/Articles/India/20170703/3137813.html
+9877,2017-06-26,24.25,93.25,24.21988831,93.20266204,above_road,Landslide blocks NH-2 between Pherzawl and Bukpi,https://www.zoramobserver.com/manipur/landslide-cuts-off-8-manipur-villages-in-pherzawl-district-for-5-days-now/
+9750,2017-06-04,25.25,93.0,25.15246863,92.94670614,natural_slope,"Flood, Landslide in Assam",http://www.nelive.in/assam/news/assam-flood-landslide-disrupts-rail-connectivity-barak-valley-over-13000-affected-due
+9876,2017-06-27,24.25,93.25,24.30415689,93.18182448,above_road,Landslide cuts off NH 2,https://www.zoramobserver.com/manipur/landslide-cuts-off-8-manipur-villages-in-pherzawl-district-for-5-days-now/
+9733,2017-06-03,23.75,92.0,23.86469956,91.8949662,natural_slope,Landslide in Tripura,https://www.sott.net/article/353005-Landslide-kills-at-least-3-in-Tripura-India
+9789,2017-05-26,26.0,92.0,25.907233,91.881892,urban,Retaining wall collapse in Nongpoh,http://www.theshillongtimes.com/2017/05/27/two-students-among-injured-in-nongpoh-landslide/
+9742,2017-06-02,25.75,94.0,25.67061161,94.11844319,urban,Landslide in Kohima,http://www.nagalandpost.com/channelnews/State/StateNews.aspx?news=TkVXUzEwMDExNTcxMA%3D%3D
+9875,2017-06-26,24.25,93.25,24.32420539,93.15020652,above_road,Landslide destroys section of National Highway 2,https://www.zoramobserver.com/manipur/landslide-cuts-off-8-manipur-villages-in-pherzawl-district-for-5-days-now/
+9712,2017-06-10,23.75,92.75,23.73354779,92.74744512,,"Landslide in Aizawl, kills 2",https://www.zoramobserver.com/mizoram/2-killed-in-landslide-triggered-by-heavy-rains/
+9704,2017-06-12,25.0,94.25,25.11956675,94.36416626,natural_slope,Mudslide in Eastern Manipur,http://www.easternmirrornagaland.com/landslide-hits-khaivarentang-homesteads-sunken/
+9745,2017-06-03,24.25,91.75,24.19467451,91.82931979,urban,Landslide in Kamalpur,http://timesofindia.indiatimes.com/city/agartala/women-2-kids-killed-in-landslide/articleshow/58994998.cms
+9904,2016-08-25,25.75,94.0,25.660517,94.104931,natural_slope,Mudslide near Kohima,http://nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDEwMTQ5OQ%3d%3d
+9931,2017-06-30,25.0,94.0,25.06657276,93.9310888,above_road,NH-2 blocked by landslide along Imphal-Dimapur section,http://e-pao.net/GP.asp?src=2..020717.jul17
+9917,2016-09-01,24.75,92.75,24.768609,92.821182,natural_slope,Landslide in Silchar,http://www.eenaduindia.com/states/east/assam/2016/09/01164302/2-bodies-found-2-others-missing-after-landslide-flood.vpf
+9770,2017-06-01,23.75,92.75,23.73941422,92.71505961,above_road,"Landslide in Mizoram, off of Aizawl",http://morungexpress.com/landslides-mizoram-aizawl-cut-off/
+9948,2017-07-01,25.0,94.25,24.95178179,94.20340026,below_road,Landslide causes Ukhrul-Imphal road to sink,https://thenortheasttoday.com/manipur-ukhrul-district-affected-by-landslide-along-imphal-ukhrul-highway-namthilog/
+9949,2017-07-03,26.0,91.75,26.10035658,91.87351723,above_road,Landslide opposite Jorabat Police Outpost,http://www.assamtribune.com/scripts/detailsnew.asp?id=jul0417/city055
+10004,2017-07-10,26.25,91.75,26.14547804,91.79364785,urban,Landslide damages house,http://www.assamtribune.com/scripts/detailsnew.asp?id=jul1117/city050
+7370,2015-08-01,24.25,94.0,24.1419,94.1078,above_road,between Moltuk to New Songjang village,http://e-pao.net/GP.asp?src=21..020815.aug15
+5084,2013-07-12,25.5,94.0,25.616,94.1167,unknown,"National Highway 2 Near Phesama Village Close To Kisama Naha Heritage Site, Kohima District, Nagaland",http://www.assamtribune.com/scripts/detailsnew.asp?id=jul1613/oth06
+2566,2010-10-08,25.5,94.25,25.4769,94.1351,unknown,"Sahong, Tabu and Pani village under Tadubi police station of Senapati district, NH-39",http://e-pao.net/GP.asp?src=23..111010.oct10
+1109,2009-08-20,25.5,93.25,25.5215,93.1645,unknown,Lumding-Badarpur section in North Cachar Hills district,http://www.prokerala.com/news/articles/a75292.html
+1961,2010-06-09,26.0,91.25,25.8833,91.2,unknown,"Ishok Chingphu(?), Bishnupur, Assam",http://e-pao.net/GP.asp?src=Snipp3..100610.jun10
+2578,2010-10-09,25.25,94.0,25.3179,94.0462,unknown,"NH-39 in Karong area, Manipur",http://www.e-pao.net/GP.asp?src=5..101010.oct10
+322,2007-10-21,24.75,93.5,24.75,93.4333,unknown,National Highway 53 at Nungba in Tamenglong district of Manipur,http://hmar.net/?p=1870
+6020,2014-05-10,24.5,91.75,24.5784,91.7227,unknown, Purba Satchhari village in Sadar upazila,http://www.thedailystar.net/backpage/landslide-kills-3-of-a-family-23595
+5552,2013-09-24,25.0,94.25,25.0985,94.3619,unknown,"Ukhrul, Manipur",http://www.morungexpress.com/regional/104056.html
+2025,2010-06-28,25.5,92.0,25.5728,91.885,unknown,"Police CID complex(?), Shillong, Meghalaya",http://www.hindustantimes.com/Girl-dies-in-landslide-flash-flood-wrecks-havoc-in-Meghalaya/Article1-564450.aspx
+5343,2013-08-17,24.75,93.5,24.7625,93.4341,unknown,The Imphal-Jiribam Section Of Nh-37 In Tamenglong District,http://www.nagalandpost.com/ChannelNews/Regional/RegionalNews.aspx?news=TkVXUzEwMDA0MzUxNQ%3D%3D-zy3k3F6024s%3D
+1611,2010-04-01,25.25,93.0,25.1553,93.028,unknown,"Paglanala village, Dholai Block, near Dwarbandh locality of the district, Cachar district (could only find district) 45 km from Silchar, Assam",http://en.apa.az/news.php?id=119178
+4382,2012-06-03,25.0,92.75,25.1175,92.8573,unknown," between Harangajao and Mailongdisa, Assa,",http://articles.timesofindia.indiatimes.com/2012-06-04/guwahati/32030359_1_barail-hill-harangajao-landslides
+2424,2010-09-13,23.5,93.0,23.591,92.9296,unknown,"near Tuivawl(?), Aizawl-Champhai rd, Aizawl district, Mizoram",http://mizoramexpress.com/index.php/2010/09/mizoram-landslides-kill-one-woman/
+5431,2013-09-01,25.0,93.5,24.9829,93.5063,unknown,"Tamenglong, Manipur",http://e-pao.net/GP.asp?src=24..050913.sep13
+3672,2011-06-29,25.5,93.25,25.5125,93.3613,unknown,"Portions of NH 39, Connectin Manipur with Assam via Nagaland",http://articles.timesofindia.indiatimes.com/2011-06-30/guwahati/29720982_1_heavy-rains-highway
+2253,2010-08-15,25.25,94.5,25.31006064,94.48265093,unknown,"Chingai-Kuingai(Quingai) route (16 kms), Chingai subdivision, Ukhrul district, Manipur",http://www.e-pao.net/GP.asp?src=28..210810.aug10
+1108,2009-08-20,25.0,93.5,24.9925,93.5,unknown,"Tamei, Tamenglong district on Imphal-Tamenglong (IT) road",http://www.kanglaonline.com/index.php?template=headline&newsid=48686&typeid=2
+3560,2011-05-31,24.75,93.5,24.8286,93.5935,unknown,"Gaoilung(Gadailong) village(?), Ward 4(?), Tamenglong, Manipur",http://kanglaonline.com/2011/06/two-children-claimed-by-landslide-at-tamenglong/
+6019,2014-05-10,24.5,91.75,24.4136,91.7561,unknown,Borolekha upazila of Moulvibazar,http://www.thedailystar.net/backpage/landslide-kills-3-of-a-family-23595
+8012,2015-09-06,26.0,91.75,25.9703,91.8584,above_road,"Umling, Meghalaya 793102, India",http://www.assamtribune.com/scripts/detailsnew.asp?id=sep0815/oth058
+141,2007-07-26,25.5,92.0,25.38,91.88,unknown,Singtam,http://www.thestatesman.net/page.news.php?clid=10&theme=&usrsess=1&id=164069
+3983,2011-09-23,26.25,91.75,26.1548,91.7351,unknown,"Maighuli, Guwahati, Meghalaya",
+3663,2011-06-28,25.75,94.0,25.6682,94.1099,unknown,"Ruzapfu valley, Kikruma Village, Phek District, Nagaland",http://www.morungexpress.com/local/67492.html
+7385,2015-08-01,24.0,94.0,24.004,93.9815,unknown,"Holenjang, Chandel district",http://indiatoday.intoday.in/story/landslide-in-manipur-near-myanmar-border-kills-21/1/455645.html
+2575,2010-10-09,25.5,93.0,25.5242,92.9914,unknown,"road between Haflong and Lanka, Assam",http://www.dnaindia.com/india/report_one-dead-road-and-rail-communication-disrupted-due-to-rains-in-assam_1450237
+3840,2011-07-25,24.75,94.0,24.6869,93.9157,unknown,Manipur,http://www.assamtribune.com/scripts/detailsnew.asp?id=jul3011/oth05
+1027,2009-05-18,24.25,91.75,24.3083,91.7333,unknown,"Sreemangal upazila, Moulvibazer.",http://www.headlinesindia.com/natural-disasters/flood/darjeeling-landslide-toll-reaches-27-12747.html
+3741,2011-07-07,25.5,94.0,25.4191,94.1079,unknown,Maram (80 km north of Imphal),http://www.e-pao.net/GP.asp?src=8..080711.jul11
+9051,2016-07-19,26.0,91.75,26.09748244,91.8744337,natural_slope,"12th Mile area at Jorabat, Meghalaya, India",http://www.nelive.in/assam/news/woman-injured-landslide
+3830,2011-07-22,24.25,94.25,24.3527,94.3429,unknown,Manipur,http://e-pao.net/GP.asp?src=6..270711.jul11
+9333,2016-02-25,25.25,92.0,25.1622,92.0104,mine,Jaflong,http://en.ntvbd.com/bangladesh/17930/Mudslide-at-Sylhet-stone-quarry-kills-worker
+6990,2015-06-24,26.0,94.5,26.0319,94.5466,above_road,"New Land (""""New Colony"""")",http://www.nagalandpost.com/channelnews/state/StateNews.aspx?news=TkVXUzEwMDA4MjI0OA%3D%3D
+9169,2016-06-12,26.25,94.25,26.1677,94.2442,above_road,"on road between Mon and Tobu near Telangsao Hydro project , Nagaland, India",http://www.nagalandpost.com/channelnews/state/StateNews.aspx?news=TkVXUzEwMDA5ODM0Mg%3D%3D
+2344,2010-08-27,24.75,93.5,24.7505,93.4221,unknown,"NH-53 at Nungba police station, Kambirong(?), Manipur",http://www.e-pao.net/GP.asp?src=27..280810.aug10
+7263,2015-07-22,25.5,94.0,25.4477,94.0489,above_road,"15 kms from Maram, National Highway-102/A (Maram Peren road)",http://www.thesangaiexpress.com/page/items/54212/massive-landslide-along-maram-peren-road-downpour-creates-havoc-in-different-parts
+5271,2013-08-04,26.25,94.5,26.284,94.5808,unknown,"Nanga, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+4424,2012-06-20,26.25,91.75,26.149,91.7351,unknown,"Lalunggaon, Guwahati,  Assam",http://twocircles.net/2012jun22/landslide_kills_three_assam.html
+3525,2011-05-22,25.0,93.5,25.0672,93.4093,unknown,"Kaiphundai(?)-Tousem(in Assam) road, Tamenglong district, Manipur",http://www.e-pao.net/GP.asp?src=15..240511.may11
+7369,2015-08-01,24.25,94.0,24.1988,94.1016,above_road,between Chalong and Paraolon,http://e-pao.net/GP.asp?src=21..020815.aug15
+4377,2012-06-02,26.25,91.75,26.1475,91.7356,unknown,"Guwahati, Assam",http://ibnlive.in.com/generalnewsfeed/news/barrak-valley-cut-off-due-to-heavy-landslides/1007155.html
+5430,2013-09-01,25.0,93.5,24.9037,93.487,unknown,"Tamenglong- Khongsang Road, Manipur",http://e-pao.net/GP.asp?src=24..050913.sep13
+7264,2015-07-22,25.5,94.0,25.4538,93.9827,above_road,22 kms to 30 kms between Sangkungmai and Willong,http://www.thesangaiexpress.com/page/items/54212/massive-landslide-along-maram-peren-road-downpour-creates-havoc-in-different-parts
+5006,2013-07-01,26.0,94.5,26.1147,94.3864,unknown,"Thillong Village, Doyang Along State Highway 1, Wokha To Merapani Road",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MDQ4MQ%3D%3D-gEvw8J4DIOI%3D
+9335,2016-05-18,24.5,92.75,24.5202,92.7239,unknown,"Bilaipur, Hailakandi district, Assam, India",http://indianexpress.com/article/india/india-news-india/at-least-10-killed-in-landslides-in-assam-rescue-operations-underway-2806810/
+7279,2015-07-24,25.0,93.5,24.9818,93.5142,other,Tamenglong Ward No-IV,http://e-pao.net/GP.asp?src=Snipp16..250715.jul15
+6288,2014-09-22,26.25,91.75,26.1985,91.7998,unknown,Noonmati,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+5087,2013-07-12,25.75,94.0,25.6269,94.1139,unknown,"National Highway 29 Near Phesama Village, Nagaland",http://www.thehindubusinessline.com/news/states/landslides-disrupt-vehicular-movement-on-nh29/article4912110.ece
+258,2007-09-11,24.5,94.0,24.4279,94.0564,unknown,"NH-39 at Imphal-Moreh section, Lokchao largest event",http://www.kanglaonline.com/index.php?template=headline&newsid=39255&typeid=1
+6143,2014-07-14,23.75,92.75,23.7327,92.7463,unknown,"Zembabawk, Aizawl",http://www.business-standard.com/article/pti-stories/rescue-operations-for-woman-swept-away-by-landslide-continue-114071500831_1.html
+9338,2016-05-18,24.5,92.5,24.4638,92.4943,natural_slope,"Sonachirra, Karimganj district, Assam, India",http://indianexpress.com/article/india/india-news-india/at-least-10-killed-in-landslides-in-assam-rescue-operations-underway-2806810/
+2421,2010-09-13,23.75,92.75,23.75406693,92.74128531,above_road,"road to Muanna Godown, Zuangtui, Mizoram",http://mizoramexpress.com/index.php/2010/09/mizoram-landslides-kill-one-woman/
+8901,2016-07-10,25.75,94.25,25.7902,94.1318,above_road,"National Highway 2, near Kohima, Nagaland, India",http://www.business-standard.com/article/news-ians/landslide-blocks-nh2-disrupting-traffic-to-and-from-manipur-116071000262_1.html
+2283,2010-08-19,25.0,93.5,24.8961,93.4957,unknown,"2 km from Khongsang village(?), road between Tamenglong and Imphal or Nungba, Manipur",http://e-pao.net/GP.asp?src=21..210810.aug10
+6016,2014-05-09,24.75,92.25,24.8669,92.3576,unknown,"Satgarakul Village, Karimganj, Assam State",http://sciencythoughts.blogspot.com/2014/05/seven-members-of-one-family-killed-by.html
+215,2007-08-28,25.75,94.0,25.7428,93.9136,unknown,Phesema area at National Highway 39,http://www.newkerala.com/july.php?action=fullnews&id=56364
+7780,2015-08-26,23.25,92.75,23.3572,92.7878,above_road,Sailam village,http://indianexpress.com/article/india/india-others/several-houses-swept-away-in-mudslide-in-the-mizoram-town-of-phullen/
+2281,2010-08-19,25.5,94.0,25.61560252,94.11603493,above_road,"Kisima, Nagaland",http://www.indiablooms.com/EnvironmentDetailsPage/environmentDetails190810a.php
+6283,2014-09-22,26.25,91.75,26.1314,91.7548,unknown,Dakhingaon,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+8930,2016-07-11,26.25,94.5,26.1699,94.4922,unknown,"North Point Colony, Akuluto, Nagaland, India",https://issuu.com/nagalandpost90/docs/july_13__2016
+285,2007-09-29,24.25,92.75,24.1293,92.6921,unknown,"National Highway, 45 Aizwal (Mizoram)",http://www.newkerala.com/oct.php?action=fullnews&id=7498
+3662,2011-06-28,25.0,94.0,25.03561729,94.0144205,below_road,"Ikou-Gangpijang road, near: Ikou, Saikul, and Gangpijang; Imphal India",http://e-pao.net/GP.asp?src=7..290611.jun11
+5427,2013-08-15,25.5,94.25,25.3833,94.1884,unknown,"Koide Government High School, Senapati, Manipur",http://e-pao.net/GP.asp?src=Snipp8..230813.aug13
+8339,2015-09-23,26.25,91.75,26.1666,91.7042,above_road,Kamakhya Temple,http://www.assamtimes.org/node/15150
+9186,2016-07-25,25.5,94.25,25.48,94.1383,above_road,"Imphal-Dimapur road  in Tadubi, Senapati district, Manipur, India",http://www.e-pao.net/GP.asp?src=Snipp1..260716.jul16
+8955,2015-11-16,25.0,91.75,25.0821,91.7783,mine,Companiganj upazila of Sylhet district,http://print.thefinancialexpress-bd.com/2015/11/17/118258
+5107,2013-07-15,25.75,94.0,25.6269,94.1139,unknown,"National Highway 29 Near Phesama Village, Nagaland",http://articles.timesofindia.indiatimes.com/2013-07-15/guwahati/40589516_1_southern-angami-youth-organization-jessami-tadubi
+6792,2015-02-22,25.25,91.75,25.1472,91.7483,mine,Bholaganj stone quarry in Companyganj upazila,http://www.dhakatribune.com/bangladesh/2015/feb/23/4-died-sylhet-landslide
+7253,2015-07-22,24.75,93.0,24.7979,92.9974,urban,Lakhipur,http://www.assamtimes.org/node/14309
+6286,2014-09-22,26.0,91.75,26.1044,91.7082,unknown,Garchuk,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+594,2008-06-19,25.0,93.75,24.9336,93.8275,unknown,"Namkaoluang village, Tamenglong-Sangrung (Khongsang) road, NH-53, Manipur",http://www.kanglaonline.com/index.php?template=headline&newsid=42473&typeid=2
+7383,2015-08-01,24.0,94.25,23.899,94.1434,unknown,"Tuitung village, Khengjoi",http://www.hindustantimes.com/india/20-dead-several-houses-swept-away-in-manipur-landslide/story-KoP6OouFBWhqxSdcnLrXJN.html
+8900,2016-07-07,25.0,94.25,25.0118,94.3136,above_road,"Imphal-Ukhrul sector of National Highway 102, Manipur, India",http://www.easternmirrornagaland.com/landslide-hampers-nh-102-traffic-restored/
+7666,2015-08-11,25.0,93.25,25.1019,93.3729,unknown,Tousem,http://e-pao.net/GP.asp?src=26..120815.aug15
+9308,2016-02-16,25.0,91.75,24.9007,91.8644,mine,Sylhet,http://www.thedailystar.net/city/woman-dies-sylhet-landslide-573988
+7701,2015-08-19,25.75,94.0,25.6278,94.1051,above_road,Phesama,http://nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA4NTE4Nw%3D%3D
+2422,2010-09-13,23.75,92.75,23.74182634,92.7141905,urban,"Hunthar Veng, Mizoram",http://mizoramexpress.com/index.php/2010/09/mizoram-landslides-kill-one-woman/
+5268,2013-08-04,26.0,94.5,26.0137,94.5163,unknown,"Zunheboto, Nagaland",http://www.morungexpress.com/local/101605.html
+6106,2014-06-26,26.25,91.75,26.1407,91.7645,unknown,Narakasur,http://twocircles.net/2014jun27/8_killed_assam_landslides_electrocution.html#.U70ydPldU1L
+3965,2011-09-06,24.75,93.0,24.808,93.117,unknown,NH 37 at Awang Khul ,http://e-pao.net/GP.asp?src=Snipp8..080911.sep11
+7838,2015-08-27,23.75,93.0,23.6866,93.017,above_road,the state highway which links the rest of the state to eastern Champhai district,http://indianexpress.com/article/india/india-others/mizoram-aizawl-houses-swept-away-graves-damaged-by-rain-and-landslide/
+2587,2010-10-10,25.75,94.0,25.6623,94.1072,unknown,"Lower Chandmari area, PWD department, Kohima, Manipur",http://www.morungexpress.com/local/56264.html
+8684,2016-07-07,26.0,91.25,25.9611,91.3681,retaining_wall,"Kamrup district, Assam, India",http://www.hindustantimes.com/india-news/two-killed-due-to-landslide-in-assam/story-iWPiQmWinCDc8gZotcTmFM.html
+1596,2010-03-27,24.75,94.0,24.7339,93.9161,unknown,"LangthAbal Khoupum, Imphal, Manipur",http://news.oneindia.in/2010/03/29/rainsstorm-cause-havoc-inmanipur.html
+1771,2010-04-20,26.25,91.75,26.1978,91.7665,unknown,"Raj Bhavan Guwahati, Assam",http://www.assamtribune.com/scripts/detailsnew.asp?id=apr2110/at06
+7364,2015-07-31,24.75,94.25,24.819,94.3551,below_road,Phungyar road,http://e-pao.net/GP.asp?src=22..010815.aug15
+10007,2017-07-10,26.25,91.75,26.19037705,91.77306002,urban,Landslide in Chandmari,http://www.assamtribune.com/scripts/detailsnew.asp?id=jul1117/city050
+6968,2015-06-13,25.5,92.25,25.463,92.2121,unknown,"Ratacherra village along the NH-44 connecting to Barak Valley in Assam and Tripura, Meghalaya, Mizoramon",http://www.newkerala.com/news/2015/fullnews-73439.html
+7373,2015-08-01,25.0,94.5,24.9111,94.4759,above_road,between Maku village and Kamjong sub division,http://e-pao.net/GP.asp?src=22..020815.aug15
+1935,2010-06-03,24.0,91.75,23.8986,91.7599,unknown,"atharamura hills, Highway 44, Tripura",http://www.telegraphindia.com/1100605/jsp/northeast/story_12529386.jsp
+2577,2010-10-09,25.5,93.75,25.5265,93.8673,unknown,"NH-39 near Khongnem(?) village, between Imphal and Dimapur, Manipur",http://www.e-pao.net/GP.asp?src=5..101010.oct10
+7276,2015-07-25,26.0,91.75,26.1062,91.8717,natural_slope,"Dispur : According to report, a huge hillock slipped into the house after heavy rain where Dinesh Bodo along with his wife and daughter lived in. Thi*",http://www.assamtalks.com/2-killed-in-jorabat-landslide.html
+2576,2010-10-09,25.5,94.25,25.4788,94.1399,unknown,"NH-39 at Tobio village(?), 7 km form Tadubi, Manipur",http://www.e-pao.net/GP.asp?src=5..101010.oct10
+4858,2013-05-11,26.25,91.75,26.1662,91.7138,unknown,"Nursery, North Guwahati, Guwahati, Assam,",http://articles.timesofindia.indiatimes.com/2013-05-12/guwahati/39203561_1_artificial-floods-guwahati-municipal-corporation-gs-road
+5269,2013-08-04,25.75,94.5,25.8376,94.5234,unknown,"Tizu, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+5270,2013-08-04,26.0,94.5,26.0481,94.4619,unknown,"Phizo, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+6284,2014-09-22,26.25,91.75,26.1324,91.8342,unknown,Batahghuli,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+7699,2015-08-19,26.0,94.5,26.0214,94.5224,unknown,Zunheboto district,http://news.webindia123.com/news/Articles/India/20150819/2663754.html
+7664,2015-08-11,24.75,93.5,24.7459,93.4251,unknown,Nungba,http://e-pao.net/GP.asp?src=26..120815.aug15
+10972,2016-12-15,26.25,91.75,26.191688,91.810079,natural_slope,Landslide at Noonmati Nijarapar,http://www.nbcdaily.com/separate-landslides-kill-two-in-assam/85170/
+7589,2015-08-19,25.25,92.5,25.2568,92.3825,above_road,National Highway 44,http://www.ibtimes.co.in/meghalaya-massive-landslide-east-jaintia-hills-flash-floods-shillong-hit-normal-life-643439
+6287,2014-09-22,26.25,91.75,26.1295,91.7056,unknown,Dhirenpara,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+2304,2010-08-21,25.5,94.0,25.5718,94.1211,unknown,"NH 39 at Kigwema(?), between Mao Gate and Kohima, Nagaland",http://www.e-pao.net/GP.asp?src=21..210810.aug10
+5273,2013-08-04,26.25,94.5,26.1807,94.5497,unknown,"Zhekuto, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+8995,2016-07-14,26.25,91.75,26.1963,91.8074,unknown,"Noonmati Nijarapar area of the city, Guwahati, Assam, India",http://indianexpress.com/article/india/india-news-india/separate-landslides-kill-two-in-assam-2913748/
+7313,2015-08-01,24.0,94.0,24.1077,94.0396,deforested_slope,Joumol of Chandel district,http://www.thesangaiexpress.com/page/items/55203/healing-touch-to-flood-landslide-affected-victims
+2567,2010-10-08,25.75,94.5,25.6633,94.4703,unknown,"Phek, Manipur",http://www.morungexpress.com/local/56264.html
+6285,2014-09-22,26.25,91.75,26.159,91.8178,above_road,VIP Road,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+868,2008-10-29,26.25,91.25,26.3333,91.25,unknown,"Kamrup, and Sonitpur, Assam",http://in.reuters.com/article/topNews/idINIndia-36198420081029
+3860,2011-07-29,25.5,94.0,25.4192,94.108,unknown,"Maram, Manipur",http://kanglaonline.com/2011/07/works-minister-visits-landslide-hit-maram-stretch-of-nh2/
+1127,2009-08-27,25.25,93.0,25.1718,93.123,unknown,between Mahur and Phaiding railway stations on Barail hills (Mahur and Barail hills located),http://www.prokerala.com/news/articles/a75292.html
+5603,2013-10-13,25.5,94.5,25.426,94.6024,unknown,"Tusom, Manipur",http://www.indiatvnews.com/news/india/people-in-manipur-evacuate-due-to-landslides-volcanic-eruption-fear-baseless-29544.html
+2042,2010-07-06,26.0,94.5,26.0093,94.5238,unknown,"Zunheboto, Nagaland",http://www.morungexpress.com/local/51540.html
+7933,2015-09-01,26.25,91.75,26.1868,91.6739,unknown,Maligaon,http://www.assamtimes.org/node/14780
+3637,2011-06-21,25.5,94.25,25.51614662,94.2341227,deforested_slope,"Lasumi village in Phek district, Kohima",https://web.archive.org/web/20110627132314/http://www.morungexpress.com/regional/67365.html
+3837,2011-07-24,26.5,93.0,26.5836,93.0038,unknown,NH 37,http://e-pao.net/GP.asp?src=17..250711.jul11
+220,2007-08-31,25.25,94.0,25.1333,93.9667,unknown,"Velnal village, Tamei sub-division and Toribari village (3 kilometer toward Tamei from Kangpokpi)",http://www.kanglaonline.com/index.php?template=headline&newsid=39138&typeid=2
+212,2007-08-26,25.5,91.75,25.5576,91.8506,unknown,National Highway No 44 at Sonarpur in Meghalaya,http://newspostindia.com/report-12963
+7372,2015-07-31,25.0,94.25,25.0634,94.3415,above_road,Naga Gate along the Ukhrul-Imphal route,http://e-pao.net/GP.asp?src=22..020815.aug15
+2570,2010-10-08,24.75,94.0,24.837,93.9128,unknown,"Tharon(?) and Langol Tarung villages, Thangmeiband constituency, Imphal, Manipur",http://e-pao.net/GP.asp?src=6..111010.oct10
+2026,2010-06-28,25.5,91.25,25.4916,91.2698,unknown,"Borsorsa(?), West Khasi Hills, Meghalaya",http://www.neinews.com/girl-dies-5-injured-in-city-l2-missing-trucks-trapped-in-borsora.html
+6110,2014-06-27,26.25,91.75,26.1619,91.7697,unknown,"Bhangagarh, Assam",http://www.assamtimes.org/node/11181
+247,2007-09-08,25.0,94.0,25.0604,93.9877,unknown,"Lower Shajouba village near Tadubi along NH 39, Manipur ",http://www.kanglaonline.com/index.php?template=headline&newsid=39218&typeid=2
+4407,2012-06-13,25.0,92.25,25.0951,92.3567,unknown,"NH44, Malidhor area,  Baleswar",http://zeenews.india.com/news/assam/road-between-silchar-guwahati-disrupted_781633.html
+545,2008-05-20,25.0,92.75,24.9849,92.8411,unknown,"A Cachar District village, near village of Srinager, Assam",http://www.telegraphindia.com/1080521/jsp/northeast/story_9297276.jsp
+7265,2015-07-22,25.5,94.0,25.5007,93.9854,above_road,Willong-Yangkhullen stretch,http://www.thesangaiexpress.com/page/items/54212/massive-landslide-along-maram-peren-road-downpour-creates-havoc-in-different-parts
+2436,2010-09-16,24.25,93.0,24.3069,93.125,unknown,"Taithu village, Churanchandpur district, Mizoram, Manipur",http://mizoramexpress.com/index.php/2010/09/landslide-hits-taithu-village-22-people-escape-death/
+7727,2015-08-20,25.75,94.0,25.6263,94.1057,below_road,between Phesama and Kuima in Nagaland,http://e-pao.net/GP.asp?src=11..220815.aug15
+7778,2015-08-26,23.75,93.0,23.8447,93.0514,above_road,Phullen’s main road,http://indianexpress.com/article/india/india-others/several-houses-swept-away-in-mudslide-in-the-mizoram-town-of-phullen/
+6290,2014-09-23,25.5,91.75,25.5772,91.8666,urban,Mawbah under Mawprem area,http://zeenews.india.com/news/north-east/eight-die-of-landslide-in-east-khasi-hills_1474744.html
+4408,2012-06-13,25.5,92.0,25.5498,92.0757,unknown,"NH44, Kuliang",http://zeenews.india.com/news/assam/road-between-silchar-guwahati-disrupted_781633.html
+4403,2012-06-10,24.75,93.5,24.8142,93.5444,unknown,"Imphal-Jiribam section of NH-37 , Manipur",http://www.thehindu.com/news/national/article3537166.ece
+2140,2010-07-25,25.0,92.75,25.0477,92.801,unknown,"road between Halfong and Redzol(?) or Silchar, Assam",http://www.telegraphindia.com/1100727/jsp/northeast/story_12728199.jsp
+2243,2010-08-13,25.75,94.0,25.70223725,94.04619681,mine,"NH-39 near Kohima Municipality Council(KMC) dumping ground, between Zubza(Sechu) and Kohima, Nagaland",http://www.e-pao.net/GP.asp?src=21..210810.aug10
+9142,2016-06-14,26.25,94.5,26.3185,94.5247,retaining_wall,"lower Majakong Ward, Mokokchung, Nagaland, India",http://www.nagalandpost.com/channelnews/state/StateNews.aspx?news=TkVXUzEwMDA5ODM4NA%3D%3D
+6107,2014-06-26,26.25,91.75,26.1844,91.7896,unknown,Bamunimaidam,http://twocircles.net/2014jun27/8_killed_assam_landslides_electrocution.html#.U70ydPldU1L
+255,2007-09-10,24.25,94.0,24.2451,94.0691,unknown,Wamkhu village along the Tengnoupal-Joupi road in Chandel district,http://www.e-pao.net/GP.asp?src=Snipp7..120907.sep07
+7660,2015-08-12,25.5,94.0,25.6237,94.1136,below_road,Phesama village,http://www.nagalandpost.com/channelnews/State/StateNews.aspx?news=TkVXUzEwMDA4NDc2Mg%3D%3D
+7389,2015-08-01,24.5,94.0,24.4072,94.0644,above_road,between Bongyang and Lokchao along the Imphal-Moreh highway,http://e-pao.net/GP.asp?src=1..020815.aug15
+2437,2010-09-16,23.75,92.75,23.7527,92.694,unknown,"Aizawl-Lengpui rd 3km from Aizawl, Mizoram, Manipur",http://mizoramexpress.com/index.php/2010/09/landslide-hits-aizawl-1-house-destroyed/
+731,2008-08-19,26.25,94.25,26.138,94.25,unknown,"Akuk village, Wokha District, Nagaland",http://www.morungexpress.com/frontpage/1984.html
+7371,2015-08-01,24.0,94.0,23.9939,94.0573,unknown,near S Lamphei Lamkhai and Sehlon village,http://e-pao.net/GP.asp?src=21..020815.aug15
+7923,2015-09-01,26.5,91.75,26.49349035,91.72137514,unknown,Amingaon,http://www.newindianexpress.com/nation/Woman-Child-Killed-in-Assam-Landslide/2015/09/01/article3005012.ece
+760,2008-08-29,25.75,94.0,25.67,94.1066,unknown,"Kohima, Nagaland",http://www.kanglaonline.com/index.php?template=headline&newsid=43189&typeid=1
+2182,2010-07-31,25.0,93.75,24.9356,93.8443,unknown,Dimapur-Imphal highway (NH 39) near Manipur,http://www.youtube.com/watch?v=jHTtW2WaJGw
+10005,2017-07-06,26.0,91.75,26.10973183,91.80317334,unknown,Landslide crushes house,http://dy365.in/news_details.php?aID=6427&subC=2
+1954,2010-06-07,24.75,93.5,24.7543,93.5039,unknown,"Irang(?) and Barak(?) and Makru(?) on highway 53 between Imphal and Jiribam, Manipur",http://e-pao.net/GP.asp?src=3..100610.jun10
+6963,2015-06-19,23.75,92.75,23.7131,92.7362,natural_slope,"Muanna locality, Mizoram",http://www.thestatesman.com/news/northeast/27-graves-damaged-in-mizoram-landslide/70263.html
+7590,2015-08-19,25.25,92.5,25.1416,92.3807,unknown,Tongseng,http://www.ibtimes.co.in/meghalaya-massive-landslide-east-jaintia-hills-flash-floods-shillong-hit-normal-life-643439
+1222,2009-10-05,23.75,92.75,23.73478778,92.72124394,urban,"Chhinga Veng, Aizawl",http://www.ptinews.com/news/316483_Three-killed--ten-injured-in-Mizoram-landslide
+8222,2016-06-22,26.25,91.75,26.1961,91.7825,natural_slope,"Piyali Phukan Nagar, Guwahati, India",http://www.nyoooz.com/guwahati/515423/woman-killed-in-wall-collapse-after-landslide-in-guwahati
+7706,2015-08-19,25.0,92.25,25.0728,92.3636,above_road,National Highway at Kuliang,http://www.assamtimes.org/node/14622
+8224,2015-09-14,23.75,92.75,23.7313,92.7187,above_road,"Aizawl, Mizoram, India",http://thenortheasttoday.com/landslides-damage-houses-graves-in-aizawl/
+4241,2012-03-04,25.25,93.75,25.1604,93.6795,unknown,Tamei constituency in Tamenlong district,http://articles.timesofindia.indiatimes.com/2012-03-04/guwahati/31120923_1_booths-repoll-polling-stations
+9334,2016-05-18,24.5,92.75,24.5204,92.7264,unknown,"Bilaipur, Hailakandi district, Assam, India",http://indianexpress.com/article/india/india-news-india/at-least-10-killed-in-landslides-in-assam-rescue-operations-underway-2806810/
+4859,2013-05-11,26.25,91.75,26.1771,91.7599,unknown,"Sarania Hills, North Guwahati, Guwahati, Assam,",http://articles.timesofindia.indiatimes.com/2013-05-12/guwahati/39203561_1_artificial-floods-guwahati-municipal-corporation-gs-road
+3916,2011-08-13,25.75,93.75,25.7713,93.8067,unknown,"Chumukedima, Dimapur",http://www.morungexpress.com/frontpage/69382.html
+3738,2011-07-06,24.75,94.0,24.8063,93.9482,unknown,"National Highway 53, Sinam Khul (near Kotlen; ~25 km from Imphal)",http://e-pao.net/GP.asp?src=16..070711.jul11
+7266,2015-07-22,25.5,94.0,25.5098,93.8794,above_road,Yangkhullen-Tamphung road till Nagaland border,http://www.thesangaiexpress.com/page/items/54212/massive-landslide-along-maram-peren-road-downpour-creates-havoc-in-different-parts
+1129,2009-08-30,24.75,94.5,24.8628,94.4182,unknown,"Road stretch from Gammom to Chamu village, under Kamjong block, Ukhrul district, Manipur",http://e-pao.net/GP.asp?src=9..070909.sep09
+253,2007-09-10,24.0,91.0,23.8917,90.9733,unknown,Nabinagar in Chittagong,http://www.thedailystar.net/story.php?nid=3742
+2166,2010-07-29,25.0,93.5,24.9786,93.5027,unknown,"Highway 53 at Tupul, Tamenglong district","http://www.portal.gsi.gov.in/portal/page?_pageid=127,875814&_dad=portal&_schema=PORTAL"
+213,2007-08-26,25.25,92.75,25.2946,92.8339,unknown,Shillong Road at Kuliang in the Jaintia Hills,http://www.telegraphindia.com/1070830/asp/northeast/story_8253906.asp
+4426,2012-06-22,26.0,91.75,26.1226,91.7162,unknown,Lalunggaon near Gorchuk area,http://thesop.org/story/20120701/woman-killed-in-guwahati-by-landslide.html
+8366,2015-09-23,25.5,92.0,25.583,91.893,natural_slope,"Shillong, Meghalaya, India",http://www.northeasttoday.in/two-women-buried-alive-in-shillong-landslide/
+1934,2010-06-03,24.5,92.5,24.6005,92.3814,unknown,Rongpur village under Bhairabhnagar panchayat in Karimganj district,http://www.telegraphindia.com/1100605/jsp/northeast/story_12529386.jsp
+5272,2013-08-04,26.25,94.5,26.2083,94.5438,unknown,"Longsa, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+580,2008-06-09,24.75,94.0,24.6596,93.9784,unknown,"near Kuloor church, in Manipur along National Highway","http://www.daijiworld.com/news/news_disp.asp?n_id=47500&n_tit=Mangalore:+Monsoon+Continues+to+Strike;+Landslide,+Houses+Collapse"
+5575,2013-10-05,25.75,94.25,25.8266,94.1497,unknown,"Chiechama, Nagaland",http://www.business-standard.com/article/current-affairs/mudslides-block-nh-2-in-nagaland-113100700032_1.html
+8996,2016-07-14,26.25,91.75,26.1768,91.7702,natural_slope,"Pub Sarania hill, South Sarania, Guwahati, Assam, India",http://indianexpress.com/article/india/india-news-india/separate-landslides-kill-two-in-assam-2913748/
+4857,2013-05-11,23.75,92.75,23.7281,92.7175,unknown,"Laipuitland , Aizawl, Mizoram",http://articles.timesofindia.indiatimes.com/2013-05-12/guwahati/39203177_1_young-mizo-association-aizawl-rescue-work
+6945,2015-06-19,25.25,93.75,25.16,93.686,above_road,"amei to Kangpokpi via Imphal road, 0.5 km from Tamei, Tamenglang District",http://e-pao.net/GP.asp?src=34..200615.jun15
+1857,2010-05-11,25.25,92.25,25.3433,92.2897,unknown,"National highway 44 at Sunapur and Tongseng in Jaintia Hills district, eastern Meghalaya",http://www.prokerala.com/news/articles/a135422.html
+4860,2013-05-11,26.0,91.75,26.1016,91.6906,unknown,"Boragaon, North Guwahati, Guwahati, Assam,",http://articles.timesofindia.indiatimes.com/2013-05-12/guwahati/39203561_1_artificial-floods-guwahati-municipal-corporation-gs-road
+4845,2013-05-07,24.25,92.75,24.2315,92.6755,unknown,"Kolasib, Saiha, Mizoram,",http://www.thehindu.com/news/national/other-states/landslides-after-heavy-premonsoon-rain-in-mizoram/article4695784.ece
+1770,2010-04-20,26.25,91.75,26.1965,91.763,unknown,"Kharghuli, Guwahati, Assam",http://www.assamtribune.com/scripts/detailsnew.asp?id=apr2110/at06
+7314,2015-08-01,23.75,94.0,23.7736,94.1201,unknown,Kale valley,http://www.thesangaiexpress.com/page/items/55203/healing-touch-to-flood-landslide-affected-victims
+7728,2015-08-22,26.0,92.0,26.1028,91.8806,above_road,Natonal Highway in Jorabat area,http://www.assamtimes.org/node/14643
+10024,2017-06-25,25.75,94.0,25.83762589,93.94633448,above_road,"Landslide on road near Ghokuto village, Nagaland",https://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDExNjg3MQ%3D%3D
+5274,2013-08-04,26.0,94.5,26.0838,94.564,unknown,"Suruhuto Town, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+7836,2015-08-27,24.0,92.75,24.042,92.6724,above_road,"National Highway 54, at Kawnpui town",http://indianexpress.com/article/india/india-others/mizoram-aizawl-houses-swept-away-graves-damaged-by-rain-and-landslide/
+7388,2015-08-01,24.5,94.0,24.416,94.0984,unknown,Senam,http://e-pao.net/GP.asp?src=1..020815.aug15
+2343,2010-08-27,25.5,94.25,25.4786,94.1327,unknown,"NH-39 at Ekai village(?), 2 km for Tadubi, Manipur",http://www.e-pao.net/GP.asp?src=27..280810.aug10
+3683,2011-07-01,26.0,94.25,25.8782,94.1739,unknown,NH-61 between Botsa and Chiechama,http://www.morungexpress.com/local/69559.html
+7591,2015-03-19,25.0,92.5,25.0318,92.4584,unknown,Ratacherra,http://www.ibtimes.co.in/meghalaya-massive-landslide-east-jaintia-hills-flash-floods-shillong-hit-normal-life-643439
+9232,2016-07-28,23.5,93.5,23.5397,93.3783,unknown,"Ngur, near Mizoram-Myanmar border, India",http://www.business-standard.com/article/pti-stories/two-killed-in-mizoram-landslide-116072900324_1.html
+4434,2012-06-25,26.0,91.75,26.1049,91.7369,unknown,"Sonaighuli area near Kahilipara, Guwahati City, Assam",http://thesop.org/story/20120701/woman-killed-in-guwahati-by-landslide.html
+5582,2013-10-06,26.25,91.75,26.1309,91.8383,unknown,"Batahguli, Guwahati, Assam",http://articles.timesofindia.indiatimes.com/2013-10-07/guwahati/42793381_1_anil-nagar-heavy-rain-nabin-nagar
+3556,2011-05-31,25.25,93.75,25.1555,93.8474,unknown,"Roads between Tamei(Tamma?), Kangpokpi and Chalwa, Manipur",http://e-pao.net/GP.asp?src=7..020611.jun11
+2569,2010-10-08,25.25,94.0,25.2745,94.0212,unknown,"Bungte Chiru village(?), Senapati district, Manipur",http://e-pao.net/GP.asp?src=6..111010.oct10
+2423,2010-09-13,23.75,92.75,23.73504471,92.71060943,above_road,"road to Kanan Veng from Hunthar Veng, Mizoram",http://mizoramexpress.com/index.php/2010/09/mizoram-landslides-kill-one-woman/
+3532,2011-05-24,25.0,92.75,25.0888,92.8551,unknown,"Silchar-Haflong rd., at Reko(Rekha )(?), near Harangajao, Barail Hills, Assam",http://articles.timesofindia.indiatimes.com/2011-05-27/guwahati/29591193_1_dima-hasao-landslide-traffic-movement
+7956,2015-09-05,26.0,91.75,26.048,91.8695,above_road,Byrnihat,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep0615/city053
+2425,2010-09-13,23.25,93.0,23.3439,93.0748,unknown,"near Tuichang(?) on Tuichang river, Aizawl-Champhai rd, Mizoram",http://mizoramexpress.com/index.php/2010/09/mizoram-landslides-kill-one-woman/
+2568,2010-10-08,24.75,93.5,24.7679,93.4108,unknown,"Nungba, Tamenglong, Manipur",http://www.assamtribune.com/scripts/detailsnew.asp?id=oct1110/oth05
+7409,2015-08-02,25.75,94.5,25.72,94.6219,unknown,Meluri Sub-Division in Phek District of Nagaland,http://www.ibnlive.com/news/india/incessant-rains-trigger-landslide-and-mud-slips-in-nagaland-1029674.html
+9219,2016-07-26,26.0,94.5,26.0101,94.5282,retaining_wall,"Zunheboto, Nagaland, India",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDEwMDE5MQ%3D%3D
+2579,2010-10-09,25.75,94.0,25.682,94.1076,unknown,"Lower Pezielietsie(Tinpati), Kohima, Manipur",http://www.indianexpress.com/news/Landslides-cut-off-N-E/695456
+8223,2015-09-14,23.75,92.75,23.7348,92.7187,above_road,"Aizawl, Mizoram, India",http://thenortheasttoday.com/landslides-damage-houses-graves-in-aizawl/
+6982,2015-06-11,25.0,92.0,24.9016,91.8771,urban,Muhona residential area of Sylhet,http://www.thedailystar.net/city/3-family-hurt-sylhet-mudslide-95881
+5300,2013-08-09,25.25,94.0,25.318,94.0441,unknown,"Senapati, Manipur",http://e-pao.net/GP.asp?src=Snipp8..230813.aug13
+7665,2015-08-11,24.75,93.5,24.7016,93.5291,unknown,Khoupum,http://e-pao.net/GP.asp?src=26..120815.aug15
+1994,2010-06-16,25.0,92.75,25.0633,92.8025,unknown,"rails between Jatinga and Longrangjao(?), Assam",http://www.ptinews.com/news/721800_Landslides--blockade-hit-trains-services-in-NC-Hills
+3760,2011-07-11,25.75,94.0,25.6703,94.1095,unknown,"NH-61, 1 km before reaching Botsa",http://www.morungexpress.com/local/68036.html
+692,2008-08-07,25.75,94.0,25.705,94.04,unknown,"National Highway-39, Dimapur-Imphal road and another under Kiphire district of Nagaland",http://www.kanglaonline.com/index.php?template=headline&newsid=43094&typeid=1
+3633,2011-06-20,26.25,94.5,26.3186,94.5121,unknown,Mokokchung,http://www.morungexpress.com/local/67219.html
+7374,2015-08-01,25.0,94.25,25.1122,94.3591,below_road,Ukhrul town Circular road from Rayotang to Viewland Zone II,http://e-pao.net/GP.asp?src=22..020815.aug15
+2205,2010-08-06,23.75,92.75,23.7365,92.7146,unknown,"Dawrpui Vengthar cemetary, Aizwal, Mizoram","http://www.portal.gsi.gov.in/portal/page?_pageid=127,875814&_dad=portal&_schema=PORTAL"
+4610,2012-11-11,23.75,92.5,23.7705,92.5217,unknown,"Dapchhuah, Mamit, Mizoram",http://www.assamtribune.com/scripts/detailsnew.asp?id=oct1312/oth06
+5275,2013-08-04,26.25,94.5,26.1498,94.6055,unknown,"Suruhuto Town, Nagaland",http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDA0MjY4Nw%3D%3D-bSp8jh3okxw%3D
+683,2008-08-01,25.0,92.0,24.896,91.9022,unknown,"Meghalaya, Kalaphahar kills",http://www.morungexpress.com/regional/1752.html
+259,2007-09-11,25.5,91.25,25.52,91.27,unknown,"Assam-Agartala National Highway, Sonarpur in Jayantiya hills of Meghalaya",http://timesofindia.indiatimes.com/India/Flood-hit_Tripura_Mizoram_remain_cut_off_for_seventh_day/articleshow/2380211.cms
+6112,2014-06-28,26.25,91.75,26.1964,91.7652,unknown,"Kharghuli Hills, Assam",http://www.assamtimes.org/node/11181
+7390,2015-08-01,24.5,94.25,24.4265,94.1913,above_road,between Tengnoupal-Sita junction and Tengnoupal Power Sub-Station,http://e-pao.net/GP.asp?src=1..020815.aug15
+2420,2010-09-13,23.75,92.75,23.72988966,92.71495623,urban,"Tuikual 'C', Aizawl, Mizoram",http://mizoramexpress.com/index.php/2010/09/mizoram-landslides-kill-one-woman/
+264,2007-09-13,26.25,91.75,26.1833,91.8,unknown,Guwahati,http://www.saharasamay.com/samayhtml/articles.aspx?newsid=84791
+6214,2014-10-05,26.0,91.75,25.9702,91.8587,above_road,Jorabat-Umiam route,http://www.telegraphindia.com/1141007/jsp/frontpage/story_18900562.jsp#.VDVSk_ldV8E
+252,2007-09-09,25.5,94.0,25.4993,94.1192,unknown,"Mao in Manipur, Phipema and Chunikhudima in Nagaland",http://www.kanglaonline.com/index.php?template=headline&newsid=39229&typeid=2
+7384,2015-08-01,24.0,94.0,23.9278,94.0906,unknown,"Wayang, Khengjoi",http://www.hindustantimes.com/india/20-dead-several-houses-swept-away-in-manipur-landslide/story-KoP6OouFBWhqxSdcnLrXJN.html
+211,2007-08-26,25.0,93.5,24.9667,93.55,unknown,Tamenglong,http://www.kanglaonline.com/index.php?template=headline&newsid=39058&typeid=1
+4384,2012-06-03,25.25,93.0,25.1775,93.0123,unknown,"between Haflong and  Bagetar, Assam",http://articles.timesofindia.indiatimes.com/2012-06-04/guwahati/32030359_1_barail-hill-harangajao-landslides
+4383,2012-06-03,25.25,93.25,25.3056,93.1265,unknown,"between Maibang and Daotohaja, Assam",http://articles.timesofindia.indiatimes.com/2012-06-04/guwahati/32030359_1_barail-hill-harangajao-landslides
+6758,2015-02-09,24.25,91.5,24.3311,91.5642,mine,Gulgaon Hill area under Bahubal upazila of Habiganj district,http://www.thedailystar.net/country/landslide-kills-2-in-habiganj-64024
+7375,2015-08-01,25.25,94.5,25.1941,94.4481,above_road,Ukhrul NH 201-Jessami road,http://e-pao.net/GP.asp?src=22..020815.aug15
+2163,2010-07-29,25.5,94.0,25.4196,94.1054,unknown,"Maram area in Senapati district, National Highway 39",http://www.assamtribune.com/scripts/detailsnew.asp?id=jul3110/oth05
+3932,2011-08-18,25.75,94.25,25.83,94.13,unknown, Botsa  and Chiechama,
+4861,2013-05-12,25.0,93.5,24.9926,93.4946,unknown,"Khongsang, Tamenglong, Manipur,",http://www.e-pao.net/GP.asp?src=23..130513.may13
+7972,2015-08-28,23.5,92.75,23.4495,92.8112,unknown,"Mizoram, India",http://indianexpress.com/article/india/india-others/mizorams-power-lifeline-on-shaky-ground-after-landslip/
+3831,2011-07-22,24.75,94.0,24.7992,93.948,unknown,Heibok Hills,http://e-pao.net/GP.asp?src=4..230711.jul11
+5584,2013-10-06,26.25,91.75,26.1665,91.7049,unknown,"Nilachal Hill, Guwahati, Assam",http://articles.timesofindia.indiatimes.com/2013-10-07/guwahati/42793381_1_anil-nagar-heavy-rain-nabin-nagar
+1986,2010-06-15,26.25,94.5,26.3335,94.5512,unknown,"Fazl Ali College, Mokokchung, Nagaland",http://www.morungexpress.com/local/50451.html
+7387,2015-08-01,25.0,94.25,24.954,94.2156,below_road,Imphal-Ukhrul road,http://e-pao.net/GP.asp?src=1..020815.aug15
+2573,2010-10-09,25.25,93.0,25.1796,93.0083,unknown,"Haflong, Assam",http://www.dnaindia.com/india/report_one-dead-road-and-rail-communication-disrupted-due-to-rains-in-assam_1450237
+319,2007-10-19,25.5,94.0,25.4379,94.1162,unknown,"Maram-Purul Road, Karong Assembly Constituency of Senapati district, Manipur",http://www.e-pao.net/GP.asp?src=5..211007.oct07
+313,2007-10-16,25.75,94.0,25.7055,94.0132,unknown,"NH-39 at Piphema,  6 km towards Dimapur from Kohima in Nagaland",http://www.kanglaonline.com/index.php?template=headline&newsid=39638&typeid=2
+6331,2014-09-08,26.0,94.75,25.9466,94.6279,unknown,Kiphire-Seyochung road near Yangzitong village,http://www.nagalandpost.com/channelnews/State/StateNews.aspx?news=TkVXUzEwMDA2Njg2NQ%3D%3D
+1987,2010-06-15,25.25,93.25,25.2269,93.1658,unknown,"rails between Mahur and Wadringdisa(?), Assam",http://www.ptinews.com/news/721800_Landslides--blockade-hit-trains-services-in-NC-Hills
+7910,2015-08-01,24.25,94.0,24.3481,94.1146,above_road,Chandel,http://e-pao.net/GP.asp?src=30..300815.aug15
+6775,2015-02-14,26.25,91.75,26.1468,91.6469,mine,Kailashpur hill,http://www.telegraphindia.com/1150215/jsp/frontpage/story_3475.jsp#.VONkky5HWUk
+1776,2010-04-21,25.25,92.25,25.3612,92.2845,unknown,Shillong-Jowai(Jwai)-Badarpur National Highway(NH 44) at Sunapur village in Jaintia Hills District,http://hmar.in/news/landslide-blocks-nh-44-for-12-hours
+6786,2015-02-19,24.5,92.5,24.6108,92.562,mine,"Hailākāndi : Two labourers died while another was injured in a landslide in Assam's Hailakandi district, the police said today.",http://www.business-standard.com/article/pti-stories/two-labourers-killed-in-landslide-115022000437_1.html
+2415,2010-09-12,25.75,94.0,25.63961883,94.11112157,unknown,power lines 5 km from Kohima,http://www.telegraphindia.com/1100916/jsp/northeast/story_12941830.jsp
+9336,2016-05-18,24.5,92.5,24.5308,92.5121,unknown,"Ramchandi , Hailakandi District, Assam, India",http://indianexpress.com/article/india/india-news-india/at-least-10-killed-in-landslides-in-assam-rescue-operations-underway-2806810/
+7837,2015-08-27,23.75,92.75,23.7269,92.7265,urban,three graveyards within Aizawl,http://indianexpress.com/article/india/india-others/mizoram-aizawl-houses-swept-away-graves-damaged-by-rain-and-landslide/
+7267,2015-07-22,25.5,94.0,25.3908,94.0926,above_road,NH-2 between Senapati and Mao,http://www.thesangaiexpress.com/page/items/54212/massive-landslide-along-maram-peren-road-downpour-creates-havoc-in-different-parts
+4848,2013-05-08,24.0,91.5,24.0896,91.4663,unknown,"Purba Simna, Tripura",http://www.upi.com/Top_News/World-News/2013/05/09/Cyclonic-storms-kill-seven-in-India/UPI-39151368107292/
+9122,2016-07-20,26.25,91.75,26.1966,91.802,unknown,"Noonmati, Guwahati, Assam, India",http://timesofindia.indiatimes.com/city/guwahati/Landslide-toll-touches-6-as-woman-buried-alive-in-Guwahati/articleshow/53314082.cms
+11152,2017-04-06,25.0,94.25,25.08303063,94.23757741,urban,Landslide in Sirakhong,https://dailyworld.in/houses-damaged-in-landslide-in-imphal/
+2574,2010-10-09,25.5,93.25,25.4749,93.1477,unknown,"between Mahur and Maigrandisa(?) or Lumding, Assam",http://www.dnaindia.com/india/report_one-dead-road-and-rail-communication-disrupted-due-to-rains-in-assam_1450237
+6282,2014-09-22,26.0,91.75,26.1097,91.7747,urban,Lalmati,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+6289,2014-09-22,26.0,91.75,26.1001,91.6849,unknown,Pamohi,http://www.assamtribune.com/scripts/detailsnew.asp?id=sep2414/at051
+130,2007-07-19,26.25,91.75,26.1699,91.7986,unknown,Guwahati,http://www.saharasamay.com/samayhtml/articles.aspx?newsid=80536
+10980,2017-04-04,25.25,93.0,25.181453,93.118105,natural_slope,Landslide in Mahur,http://www.dnaindia.com/india/report-all-schools-in-dima-haso-district-closed-due-to-bad-weather-2381478
+10983,2017-03-16,25.25,92.0,25.178619,92.012806,above_river,Jaflong Landslide Caused by Illegal Stone Picking,https://www.jagonews24.com/en/national/news/20458
+10964,2016-11-01,24.5,91.5,24.506937,91.588893,natural_slope,Sankarsena landslide buries two during hill-cutting,http://bdnews24.com/bangladesh/2016/11/01/two-labourers-die-in-habiganj-landslip
+10988,2017-07-09,25.75,91.75,25.82601444,91.87113067,above_road,Landslide on NH-6,http://www.theshillongtimes.com/2017/07/10/landslide-in-ri-bhoi-blocks-nh-6/
+11150,2017-03-30,24.75,93.75,24.79591421,93.72386429,above_road,NH-37 Landslide in the Tamenglong District,http://www.nagalandpost.com/ChannelNews/Regional/RegionalNews.aspx?news=TkVXUzEwMDExMjEyMg%3D%3D
+10985,2017-06-17,25.5,91.75,25.43807422,91.79904872,natural_slope,Fatal landslide in Mawjrong,http://www.arunachaltimes.in/six-killed-in-meghalaya-landslides/
+10989,2017-02-15,25.5,92.0,25.51826286,91.9630294,mine,Stone Quarry Landslide in Lamlyer,http://www.theshillongtimes.com/2017/02/16/2-die-in-quarry-landslide/
+10974,2017-04-05,26.25,91.75,26.16066111,91.85294885,urban,Fatal landslide in Bonda,http://echoofindia.com/guwahati-landslide-kills-2-labourers-guwahati-3-die-lightning-strikes-across-assam-125768
+10962,2017-06-17,23.75,93.0,23.65637182,93.02746602,above_road,Landslide damages Aizawl-Champhai Road,https://www.zoramobserver.com/mizoram/landslides-cut-off-various-parts-of-mizoram-as-rain-continues/
+10982,2017-03-06,25.0,91.75,25.092576,91.763689,mine,Quarry Worker Killed in Companigonj Landslide,http://thedailytribunal.net/landslide-claims-quarry-laborer-in-companigonj/
+10977,2017-04-04,25.5,93.25,25.481623,93.141692,above_road,Landslides along National Highway 54,http://www.dnaindia.com/india/report-all-schools-in-dima-haso-district-closed-due-to-bad-weather-2381478
+11153,2017-07-09,24.75,94.0,24.83507319,93.89896294,natural_slope,Landslide in Langol Laimanai,http://www.hindustantimes.com/india-news/manipur-heavy-rains-trigger-landslides-along-national-highways/story-84kUb5i3oGENZmSEVhJ3eO.html
+10967,2017-07-10,24.25,93.75,24.37169581,93.70684171,above_road,Landslide near Molnom blocks road,http://www.imphaltimes.com/news/item/9009-state-medical-team-rushes-henglep-sub-division-stranded-midway-due-to-landslide
+10987,2017-06-17,25.75,92.0,25.67836832,91.9234343,unknown,Fatal landslide in Umiam,http://www.arunachaltimes.in/six-killed-in-meghalaya-landslides/
+10984,2017-03-08,25.25,92.0,25.167803,92.019575,mine,Makeshift Stone Quarry Landslide Kills Worker,http://dailyasianage.com/news/51110/sylhet-worker-killed-in-landslide
+10966,2017-06-18,24.75,92.25,24.70412149,92.23034662,natural_slope,Fatal landslide in Dimai village,http://thedailynewnation.com/news/137920/two-killed-in-barlekha-landslide.html
+10979,2017-04-04,25.25,93.25,25.195355,93.172758,above_road,Landslide in Phaiding,http://www.dnaindia.com/india/report-all-schools-in-dima-haso-district-closed-due-to-bad-weather-2381478
+10963,2017-06-12,23.25,92.75,23.33501164,92.85410625,natural_slope,Damaging landslide in Serchhip District,http://www.ifp.co.in/item/1220-mizoram-calamity-12-dead-877-houses-damaged
+10981,2017-01-23,25.0,91.75,25.08734272,91.75063827,mine,Companiganj Landslide in Stone Quarry,http://www.newagebd.net/article/7829/death-toll-from-sylhet-landslide-rises-to-five
+10968,2017-07-09,24.25,93.25,24.27173018,93.28039349,above_road,Landslide blocks road near Thanlon,http://www.hindustantimes.com/india-news/manipur-heavy-rains-trigger-landslides-along-national-highways/story-84kUb5i3oGENZmSEVhJ3eO.html
+11158,2017-07-12,25.75,94.0,25.69111465,94.09483333,natural_slope,"Landslide destroys houses in Kohiama, near High School area",http://www.easternmirrornagaland.com/21-houses-destroyed-by-landslide-in-kohima-town/
+10969,2017-03-19,23.25,93.75,23.32140323,93.75079688,natural_slope,Kalay-Tiddim-Reed Route Landslide near Sozan village suspends border trade,http://www.elevenmyanmar.com/local/8413
+10976,2017-04-04,25.0,92.75,25.118398,92.853913,above_road,Landslide in Harangajao,http://www.dnaindia.com/india/report-all-schools-in-dima-haso-district-closed-due-to-bad-weather-2381478
+10978,2017-04-04,25.25,93.0,25.132228,93.04681,above_road,Landslide in N. Leikul,http://www.dnaindia.com/india/report-all-schools-in-dima-haso-district-closed-due-to-bad-weather-2381478
+11159,2017-07-09,25.75,94.0,25.6320357,94.10065403,above_road,Landslide on NH-2 between Sinam and Laijang,http://www.hindustantimes.com/india-news/manipur-heavy-rains-trigger-landslides-along-national-highways/story-84kUb5i3oGENZmSEVhJ3eO.html
+10959,2017-03-16,23.5,91.25,23.438189,91.125374,natural_slope,Comilla Landslide Kills Two,http://www.daily-sun.com/printversion/details/213012/2-killed-in-Comilla-landslide
+10961,2017-04-25,24.0,92.75,24.0135808,92.67420963,above_road,Landslide blocks NH-54,https://www.outlookindia.com/newsscroll/landslides-after-heavy-premonsoon-rain-in-mizoram/1035823
+11156,2017-05-16,25.75,94.0,25.73318099,93.99655231,above_road,Landslide on NH-29 between Dimapur and Kohima,https://thenortheasttoday.com/nagaland-heavy-rainfall-and-landslide-massively-damages-nh-29/
+11155,2017-07-08,25.75,94.0,25.72019272,94.03225673,natural_slope,Landslides at Kiruphema village,https://news.webindia123.com/news/articles/India/20170708/3142321.html
+11154,2017-04-07,25.75,94.0,25.77171292,93.93507183,above_road,Landslide blocks NH-29 between Pherima and Phiphema,http://www.nagalandpost.com/ChannelNews/State/StateNews.aspx?news=TkVXUzEwMDExMjUzMQ%3D%3D
+10965,2017-06-19,24.25,91.75,24.33197035,91.8008536,above_road,Landslide in Lawachara National Park,http://www.thedailystar.net/backpage/rail-link-sylhet-cut-6-hours-1422739
+10986,2017-07-06,25.75,92.0,25.82860033,91.876717,above_road,Landslide on NH-6,http://www.theshillongtimes.com/2017/07/07/landslide-blocks-nh-6-hundreds-stranded/
+10960,2016-09-17,23.75,92.75,23.725943,92.7178,,Landslide in Mizoram,http://indianexpress.com/article/india/india-news-india/massive-landslide-in-mizoram-kills-five/
+11157,2017-07-09,25.75,94.0,25.73111942,93.98827528,above_road,Significant landslide blocks NH-29 near Peducha,http://www.easternmirrornagaland.com/landslide-near-peducha-cuts-off-national-highway-29/
+11151,2017-07-08,25.0,94.25,25.06466676,94.27420555,above_river,Landslides along Lamlang River,http://e-pao.net/GP.asp?src=4..090717.jul17
+11149,2017-07-09,24.75,93.5,24.82767572,93.51825,below_road,Landslide on NH-37,http://www.hindustantimes.com/india-news/manipur-heavy-rains-trigger-landslides-along-national-highways/story-84kUb5i3oGENZmSEVhJ3eO.html
+10975,2017-04-29,25.5,92.75,25.61919207,92.7094701,natural_slope,Fatal landslide in Makhim village,http://www.indiablooms.com/ibns_new/news-details/N/30787/assam-three-children-die-in-landslide-in-west-karbi-anglong.html
+11162,2017-07-09,26.5,93.25,26.56636244,93.13195098,above_road,Landslide blocks NH-37,https://dailyworld.in/nagaon-a-landslide-at-national-highway-37-near-burapahar-area-in/
+10973,2016-12-15,26.25,91.75,26.181606,91.772042,urban,Landslide at Pub Sarania Hill,http://www.nbcdaily.com/separate-landslides-kill-two-in-assam/85170/

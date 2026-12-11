@@ -1,0 +1,11 @@
+.route-evidence,.journey-preview{margin:.7rem 0;padding:.8rem .9rem;border:1px solid #ceb05b;border-radius:12px;background:#fff6de;color:#372d15;line-height:1.45}
+.route-evidence dl{display:grid;gap:.24rem;margin:.45rem 0 0;font-size:.86rem}
+.route-evidence dl:empty{display:none}
+.route-evidence dl div{display:grid;grid-template-columns:minmax(6rem,auto) 1fr;gap:.45rem}
+.route-evidence dd{margin:0}
+.route-evidence dt{font-weight:650}
+.wide-result small{grid-column:1/-1;display:block;font-size:.76rem;text-align:left}
+.journey-preview label{display:flex;align-items:flex-start;gap:.55rem;font-size:.86rem;margin:.55rem 0}
+.journey-preview label input[type=checkbox]{appearance:auto;width:1.1em;height:1.1em;flex:0 0 auto;margin:.12em 0 0;padding:0;accent-color:#29544e}
+.journey-preview button{margin:.35rem .35rem 0 0}
+.wide-results .wide-result{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:.45rem;row-gap:.24rem;text-align:left}

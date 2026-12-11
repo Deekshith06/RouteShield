@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173d35"><title>Journey planner · RouteShield NER</title>
+<link rel="stylesheet" href="/planner/style.css"><script type="module" src="/planner/app.js"></script></head>
+<body><header><div class="wrap top"><strong><span class="mark" aria-hidden="true">↗</span> RouteShield <small>NER</small></strong><a id="map-link" hidden href="/">Operations map ↗</a></div></header>
+<main class="wrap"><section class="intro"><p class="kicker">Delivery planning</p><h1>Compare journeys</h1>
+<p>Choose a crew and a delivery deadline. See how stops and uncertain delays change which route you would take.</p>
+<span id="source">Illustrative routes · editable assumptions</span></section>
+<form id="plan"><section class="panel"><h2>Dispatch settings</h2>
+<div class="settings">
+<label>Crew<select name="crew"><option value="1">One driver</option><option value="2">Two drivers</option></select></label>
+<label>Deadline after departure (min)<input required type="number" name="deadline" min="1" max="43200" value="1080"></label>
+<label>Driving limit per driver (min)<input required type="number" name="limit" min="30" max="1440" value="420"></label>
+<label>Qualifying rest (min)<input required type="number" name="rest" min="5" max="1440" value="60"></label>
+<label>Lateness weight<select name="beta"><option value="0">0 · elapsed time only</option><option selected value="1">1 · equal weight</option><option value="3">3 · deadline priority</option></select></label>
+</div></section><div id="candidates" class="pair"></div>
+<details class="policy"><summary>How the scenario works</summary><p>Each route has one midpoint where weather, toll, inspection and planned stops occur in that order. The inspection has two possible outcomes. All other durations are fixed. Drivers start rested. Passenger time qualifies as rest. Weather, toll and personal stops interrupt qualifying rest. The crew policy is an experiment setting. Durations and likelihoods are assumptions.</p>
+<p>The planner minimizes mean elapsed minutes plus the lateness weight times mean minutes late. A closed route is ineligible. Each route’s 90th percentile is the earliest elapsed time covering at least 90% of its assumed outcomes.</p></details>
+<div class="actions"><button type="submit" id="compare">Compare journeys <span aria-hidden="true">→</span></button><button type="button" class="secondary" id="reset-scenario">Reset scenario</button></div></form>
+<p role="status" aria-live="polite" id="status"></p><section id="results" hidden aria-label="Journey results"></section></main>
+<footer class="wrap">RouteShield NER · Scenario-based capstone prototype</footer></body></html>

@@ -1,0 +1,49 @@
+{
+  "method": "L2 logistic regression",
+  "threshold_mm": 10,
+  "intercept": -1.7073922417720206,
+  "weights": [
+    -0.020627784356606328,
+    -0.8447795107370483,
+    1.3518373878675651,
+    0.09000144573538929,
+    -0.07013819337209556
+  ],
+  "features": [
+    "Annual sine",
+    "Annual cosine",
+    "Previous day rain (log1p)",
+    "3-day mean rain (log1p)",
+    "7-day mean rain (log1p)"
+  ],
+  "means": [
+    -0.00011937400205973487,
+    -0.0023967306358789924,
+    1.5346718593003403,
+    1.6564330921156796,
+    1.7609152982709035
+  ],
+  "scales": [
+    0.7079487310276257,
+    0.7062597508484263,
+    1.2767255421826946,
+    1.2189888817673538,
+    1.1569362462785102
+  ],
+  "raw_days": 4018,
+  "train_days": 2915,
+  "test_days": 1096,
+  "train_start": "2015-01-08",
+  "train_end": "2022-12-31",
+  "test_start": "2023-01-01",
+  "test_end": "2025-12-31",
+  "data_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.58&longitude=91.89&start_date=2015-01-01&end_date=2025-12-31&daily=precipitation_sum&models=era5&timezone=Asia%2FKolkata",
+  "sha256": "4d4a37ac1139b7a6e6ef0061a3d1604f2d79a12db956f72f3613ac7ae425efdf",
+  "grid": [
+    25.5,
+    92.0
+  ],
+  "brier": 0.11714451408876492,
+  "baseline_brier": 0.1411986961709188,
+  "test_events": 297
+}

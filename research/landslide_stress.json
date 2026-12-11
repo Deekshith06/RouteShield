@@ -1,0 +1,64 @@
+{
+  "train_cell_days": 35064,
+  "test_cell_days": 8772,
+  "train_reports": 82,
+  "test_reports": 23,
+  "test_reports_by_year": {
+    "2015": 15,
+    "2016": 8
+  },
+  "cells": 12,
+  "cells_with_test_reports": 8,
+  "timezone_note": "Calendar-dated labels; this exercise does not verify live issuance or reporting lag.",
+  "budget_note": "Top floor(0.05 \u00d7 test cell-days) within the retrospective test window. Ties averaged. Not a live operating threshold or evaluation of true landslide incidence.",
+  "scores": {
+    "rain_bins": {
+      "n": 8772,
+      "positive": 23,
+      "prevalence": 0.0026219790241678066,
+      "brier": 0.002607510551757646,
+      "average_precision": 0.007931210758207411,
+      "alert_budget_5pct": {
+        "review_cell_days": 438,
+        "expected_reports_captured": 4.0,
+        "recall": 0.17391304347826086,
+        "precision": 0.0091324200913242
+      }
+    },
+    "pooled_month": {
+      "n": 8772,
+      "positive": 23,
+      "prevalence": 0.0026219790241678066,
+      "brier": 0.002610237552239367,
+      "average_precision": 0.005845341206626784,
+      "alert_budget_5pct": {
+        "review_cell_days": 438,
+        "expected_reports_captured": 3.532258064516129,
+        "recall": 0.1535764375876578,
+        "precision": 0.008064516129032258
+      }
+    },
+    "cell_month": {
+      "n": 8772,
+      "positive": 23,
+      "prevalence": 0.0026219790241678066,
+      "brier": 0.002604844983179025,
+      "average_precision": 0.011721473908433465,
+      "alert_budget_5pct": {
+        "review_cell_days": 438,
+        "expected_reports_captured": 5.2,
+        "recall": 0.22608695652173913,
+        "precision": 0.011872146118721462
+      }
+    }
+  },
+  "rain_minus_local_brier": 2.665568578621252e-06,
+  "rain_minus_local_brier_block95": [
+    -1.5349503591409918e-05,
+    2.1327383900465038e-05
+  ],
+  "input_sha256": {
+    "nasa_landslides.csv": "f27687ba21a359e18a895f8f4f43e0d44f7a9d60a25cdb575fc6d09429fd216a",
+    "era5_landslide_sites.json.gz": "ee6dba94faa6771d96ce2de72e5b9e1df1efc6bfd3a6e967235d3dd4a75bd6b8"
+  }
+}

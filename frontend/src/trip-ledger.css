@@ -1,0 +1,8 @@
+.evidence-entry p,.field-record{font-size:13px;line-height:1.45}
+.evidence-entry button{border:1px solid #aab9aa;border-radius:5px;background:#f8f9f3;color:#194b35;font-size:13px;padding:6px 9px;margin:6px 4px 3px 0}
+.evidence-entry button:disabled{opacity:.55}
+.evidence-entry button:focus-visible,.evidence-entry summary:focus-visible{outline:2px solid #275d95;outline-offset:2px}
+.evidence-entry a{text-decoration:underline}
+.field-record{border-top:1px solid #cbd5c9;padding:10px 0;overflow-wrap:anywhere}
+.field-record input,.field-record select{min-width:0;max-width:100%}
+#trip-records{padding:15px 18px}

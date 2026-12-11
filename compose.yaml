@@ -1,0 +1,86 @@
+services:
+  db:
+    build:
+      context: ./backend
+      dockerfile: postgres.Dockerfile
+    environment:
+      POSTGRES_DB: ner
+      POSTGRES_USER: ${NER_DB_BOOTSTRAP_USER:-ner_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      NER_WEB_DB_PASSWORD: ${NER_WEB_DB_PASSWORD:?Set NER_WEB_DB_PASSWORD in .env}
+      NER_INGEST_DB_PASSWORD: ${NER_INGEST_DB_PASSWORD:?Set NER_INGEST_DB_PASSWORD in .env}
+      NER_WEATHER_DB_PASSWORD: ${NER_WEATHER_DB_PASSWORD:?Set NER_WEATHER_DB_PASSWORD in .env}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+      - ./backend/schema.sql:/docker-entrypoint-initdb.d/10-schema.sql:ro
+      - ./backend/database/20-roles.sh:/docker-entrypoint-initdb.d/20-roles.sh:ro
+      - ./backend/database/roles.sql:/opt/ner/database/roles.sql:ro
+      - ./backend/migrations:/opt/ner/migrations:ro
+    healthcheck:
+      test: ["CMD-SHELL", 'PGPASSWORD="$$POSTGRES_PASSWORD" psql -XAtq -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB" -c "SELECT to_regclass(''public.geography_generation'') IS NOT NULL AND EXISTS (SELECT FROM pg_roles WHERE rolname = ''ner_web'') AND EXISTS (SELECT FROM pg_roles WHERE rolname = ''ner_ingest'') AND EXISTS (SELECT FROM pg_roles WHERE rolname = ''ner_weather'')" | grep -qx t']
+      interval: 5s
+      timeout: 4s
+      retries: 20
+    restart: unless-stopped
+  api:
+    build: ./backend
+    environment:
+      NER_DB_HOST: db
+      NER_DB_USER: ner_web
+      NER_DB_PASSWORD: ${NER_WEB_DB_PASSWORD:?Set NER_WEB_DB_PASSWORD in .env}
+      NER_REVIEW_TOKEN: ${NER_REVIEW_TOKEN:?Set NER_REVIEW_TOKEN in .env}
+      NER_PUBLIC_ORIGIN: ${NER_PUBLIC_ORIGIN:-}
+      NER_FLEET_ENABLED: ${NER_FLEET_ENABLED:-false}
+      NER_DATA_DIR: /data
+    volumes:
+      - geodata:/data:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    init: true
+    restart: unless-stopped
+  ingest:
+    profiles: ["pipeline"]
+    build: ./backend
+    environment:
+      NER_DB_HOST: db
+      NER_DB_USER: ner_ingest
+      NER_DB_PASSWORD: ${NER_INGEST_DB_PASSWORD:?Set NER_INGEST_DB_PASSWORD in .env}
+      OPENTOPOGRAPHY_API_KEY: ${OPENTOPOGRAPHY_API_KEY:-}
+      OSMNX_OVERPASS_URL: ${OSMNX_OVERPASS_URL:-https://overpass-api.de/api}
+      NER_DATA_DIR: /data
+    volumes:
+      - geodata:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "-m", "ner.ingest_ner_geodata", "--geography-only"]
+    init: true
+  weather:
+    profiles: ["weather"]
+    build: ./backend
+    environment:
+      NER_DB_HOST: db
+      NER_DB_USER: ner_weather
+      NER_DB_PASSWORD: ${NER_WEATHER_DB_PASSWORD:?Set NER_WEATHER_DB_PASSWORD in .env}
+      NER_DATA_DIR: /data
+    volumes:
+      - geodata:/data:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "-m", "ner.ml_hazard_model", "serve", "--interval", "1800"]
+    init: true
+    restart: unless-stopped
+  web:
+    build: ./frontend
+    environment:
+      NER_GATEWAY_USER: ${NER_GATEWAY_USER:?Set NER_GATEWAY_USER in .env}
+      NER_GATEWAY_PASSWORD_HASH: ${NER_GATEWAY_PASSWORD_HASH:?Set NER_GATEWAY_PASSWORD_HASH in .env}
+    depends_on: ["api"]
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped
+volumes:
+  postgres:
+  geodata:
